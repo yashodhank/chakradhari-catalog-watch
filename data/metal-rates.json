@@ -2,7 +2,7 @@
   "latest": {
     "date": "2026-11-27",
     "session": "PM",
-    "observed_at": "2026-11-28T10:41:34.605962+00:00",
+    "observed_at": "2026-11-29T10:45:33.148389+00:00",
     "source": "https://www.ibjarates.com/",
     "units": {
       "gold": "INR per 10 g",
@@ -99,7 +99,7 @@
       "fxInrPerUsd": 93.003559,
       "worldBankSource": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
       "fxSource": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-      "observedAt": "2026-11-28T10:41:35.754311+00:00"
+      "observedAt": "2026-11-29T10:45:34.425239+00:00"
     }
   },
   "history": [
@@ -1077,7 +1077,7 @@
       "fxInrPerUsd": 93.003559,
       "worldBankSource": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
       "fxSource": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-      "observedAt": "2026-11-28T10:41:35.754311+00:00",
+      "observedAt": "2026-11-29T10:45:34.425239+00:00",
       "rates": {
         "Aluminium": {
           "ratePerGram": 0.28468,
