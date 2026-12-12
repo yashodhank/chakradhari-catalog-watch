@@ -1,8 +1,8 @@
 {
   "latest": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "session": "PM",
-    "observed_at": "2026-12-11T18:27:31.867346+00:00",
+    "observed_at": "2026-12-12T17:06:03.358880+00:00",
     "source": "https://www.ibjarates.com/",
     "units": {
       "gold": "INR per 10 g",
@@ -11,13 +11,13 @@
     },
     "gst_included": false,
     "rates": {
-      "Gold 999": 129157,
-      "Gold 995": 128640,
-      "Gold 916": 118308,
-      "Gold 750": 96868,
-      "Gold 585": 75557,
-      "Silver 999": 157405,
-      "Platinum 999": 48047
+      "Gold 999": 127241,
+      "Gold 995": 126732,
+      "Gold 916": 116553,
+      "Gold 750": 95431,
+      "Gold 585": 74436,
+      "Silver 999": 152967,
+      "Platinum 999": 47305
     },
     "otherRates": {
       "Aluminium": {
@@ -99,7 +99,7 @@
       "fxInrPerUsd": 92.425139,
       "worldBankSource": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
       "fxSource": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-      "observedAt": "2026-12-11T18:27:33.123628+00:00"
+      "observedAt": "2026-12-12T17:06:04.223846+00:00"
     }
   },
   "history": [
@@ -1236,6 +1236,27 @@
         "Silver 999": 157405,
         "Platinum 999": 48047
       }
+    },
+    {
+      "date": "2026-12-11",
+      "session": "PM",
+      "observed_at": "2026-12-12T17:06:03.358880+00:00",
+      "source": "https://www.ibjarates.com/",
+      "units": {
+        "gold": "INR per 10 g",
+        "silver": "INR per kg",
+        "platinum": "INR per 10 g"
+      },
+      "gst_included": false,
+      "rates": {
+        "Gold 999": 127241,
+        "Gold 995": 126732,
+        "Gold 916": 116553,
+        "Gold 750": 95431,
+        "Gold 585": 74436,
+        "Silver 999": 152967,
+        "Platinum 999": 47305
+      }
     }
   ],
   "referenceHistory": [
@@ -1245,7 +1266,7 @@
       "fxInrPerUsd": 92.425139,
       "worldBankSource": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
       "fxSource": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-      "observedAt": "2026-12-11T18:27:33.123628+00:00",
+      "observedAt": "2026-12-12T17:06:04.223846+00:00",
       "rates": {
         "Aluminium": {
           "ratePerGram": 0.28587,
