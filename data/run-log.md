@@ -2085,3 +2085,19 @@ Six sitemap-listed Rudraksha URLs whose detail pages were malformed or returned 
 - Currency-mismatched localized prices ignored: 0
 - Localized price observations repaired from compatible structured data: 0
 - Evidence: https://www.chakradhari.com/sitemap/products/1.xml
+
+## 2026-12-24T09:04:21Z
+
+- Run ID: 20261224T090421Z
+- Result: Partial detail refresh; complete product-sitemap catalog boundary.
+- Product sitemap URLs: 1,871
+- Active products: 1,871
+- In stock: 1,840
+- Out of stock: 16
+- Added: 1; suspected removals: 0; confirmed removals: 2; restocks: 0; price changes: 16.
+- Detail pages attempted/succeeded: 80/74
+- Access errors: 6
+- Currency detected: INR
+- Currency-mismatched localized prices ignored: 0
+- Localized price observations repaired from compatible structured data: 0
+- Evidence: https://www.chakradhari.com/sitemap/products/1.xml
