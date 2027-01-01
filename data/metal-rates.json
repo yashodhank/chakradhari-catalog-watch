@@ -1,8 +1,8 @@
 {
   "latest": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "session": "PM",
-    "observed_at": "2026-12-31T09:40:30.256565+00:00",
+    "observed_at": "2027-01-01T09:58:37.555989+00:00",
     "source": "https://www.ibjarates.com/",
     "units": {
       "gold": "INR per 10 g",
@@ -11,95 +11,95 @@
     },
     "gst_included": false,
     "rates": {
-      "Gold 999": 122846,
-      "Gold 995": 122354,
-      "Gold 916": 112527,
-      "Gold 750": 92135,
-      "Gold 585": 71865,
-      "Silver 999": 144230,
-      "Platinum 999": 51670
+      "Gold 999": 123272,
+      "Gold 995": 122778,
+      "Gold 916": 112917,
+      "Gold 750": 92454,
+      "Gold 585": 72114,
+      "Silver 999": 146462,
+      "Platinum 999": 52428
     },
     "otherRates": {
       "Aluminium": {
-        "ratePerGram": 0.28975,
+        "ratePerGram": 0.2893,
         "currency": "INR",
         "purity": 1000,
         "basis": "monthly_reference",
         "date": "2026-11",
         "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
         "fxSource": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-        "fxDate": "2026-12-30",
+        "fxDate": "2026-12-31",
         "unit": "INR per gram",
         "context": "International bulk commodity average, not Indian retail"
       },
       "Copper": {
-        "ratePerGram": 1.22805,
+        "ratePerGram": 1.22612,
         "currency": "INR",
         "purity": 1000,
         "basis": "monthly_reference",
         "date": "2026-11",
         "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
         "fxSource": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-        "fxDate": "2026-12-30",
+        "fxDate": "2026-12-31",
         "unit": "INR per gram",
         "context": "International bulk commodity average, not Indian retail"
       },
       "Lead": {
-        "ratePerGram": 0.17209,
+        "ratePerGram": 0.17182,
         "currency": "INR",
         "purity": 1000,
         "basis": "monthly_reference",
         "date": "2026-11",
         "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
         "fxSource": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-        "fxDate": "2026-12-30",
+        "fxDate": "2026-12-31",
         "unit": "INR per gram",
         "context": "International bulk commodity average, not Indian retail"
       },
       "Tin": {
-        "ratePerGram": 4.13606,
+        "ratePerGram": 4.12956,
         "currency": "INR",
         "purity": 1000,
         "basis": "monthly_reference",
         "date": "2026-11",
         "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
         "fxSource": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-        "fxDate": "2026-12-30",
+        "fxDate": "2026-12-31",
         "unit": "INR per gram",
         "context": "International bulk commodity average, not Indian retail"
       },
       "Nickel": {
-        "ratePerGram": 1.46571,
+        "ratePerGram": 1.46341,
         "currency": "INR",
         "purity": 1000,
         "basis": "monthly_reference",
         "date": "2026-11",
         "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
         "fxSource": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-        "fxDate": "2026-12-30",
+        "fxDate": "2026-12-31",
         "unit": "INR per gram",
         "context": "International bulk commodity average, not Indian retail"
       },
       "Zinc": {
-        "ratePerGram": 0.34989,
+        "ratePerGram": 0.34934,
         "currency": "INR",
         "purity": 1000,
         "basis": "monthly_reference",
         "date": "2026-11",
         "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
         "fxSource": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-        "fxDate": "2026-12-30",
+        "fxDate": "2026-12-31",
         "unit": "INR per gram",
         "context": "International bulk commodity average, not Indian retail"
       }
     },
     "monthlyReference": {
       "month": "2026-11",
-      "fxDate": "2026-12-30",
-      "fxInrPerUsd": 93.679815,
+      "fxDate": "2026-12-31",
+      "fxInrPerUsd": 93.532641,
       "worldBankSource": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
       "fxSource": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-      "observedAt": "2026-12-31T09:40:31.196837+00:00"
+      "observedAt": "2027-01-01T09:58:38.252299+00:00"
     }
   },
   "history": [
@@ -1509,86 +1509,107 @@
         "Silver 999": 144230,
         "Platinum 999": 51670
       }
+    },
+    {
+      "date": "2026-12-31",
+      "session": "PM",
+      "observed_at": "2027-01-01T09:58:37.555989+00:00",
+      "source": "https://www.ibjarates.com/",
+      "units": {
+        "gold": "INR per 10 g",
+        "silver": "INR per kg",
+        "platinum": "INR per 10 g"
+      },
+      "gst_included": false,
+      "rates": {
+        "Gold 999": 123272,
+        "Gold 995": 122778,
+        "Gold 916": 112917,
+        "Gold 750": 92454,
+        "Gold 585": 72114,
+        "Silver 999": 146462,
+        "Platinum 999": 52428
+      }
     }
   ],
   "referenceHistory": [
     {
       "month": "2026-11",
-      "fxDate": "2026-12-30",
-      "fxInrPerUsd": 93.679815,
+      "fxDate": "2026-12-31",
+      "fxInrPerUsd": 93.532641,
       "worldBankSource": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
       "fxSource": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-      "observedAt": "2026-12-31T09:40:31.196837+00:00",
+      "observedAt": "2027-01-01T09:58:38.252299+00:00",
       "rates": {
         "Aluminium": {
-          "ratePerGram": 0.28975,
+          "ratePerGram": 0.2893,
           "currency": "INR",
           "purity": 1000,
           "basis": "monthly_reference",
           "date": "2026-11",
           "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
           "fxSource": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-          "fxDate": "2026-12-30",
+          "fxDate": "2026-12-31",
           "unit": "INR per gram",
           "context": "International bulk commodity average, not Indian retail"
         },
         "Copper": {
-          "ratePerGram": 1.22805,
+          "ratePerGram": 1.22612,
           "currency": "INR",
           "purity": 1000,
           "basis": "monthly_reference",
           "date": "2026-11",
           "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
           "fxSource": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-          "fxDate": "2026-12-30",
+          "fxDate": "2026-12-31",
           "unit": "INR per gram",
           "context": "International bulk commodity average, not Indian retail"
         },
         "Lead": {
-          "ratePerGram": 0.17209,
+          "ratePerGram": 0.17182,
           "currency": "INR",
           "purity": 1000,
           "basis": "monthly_reference",
           "date": "2026-11",
           "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
           "fxSource": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-          "fxDate": "2026-12-30",
+          "fxDate": "2026-12-31",
           "unit": "INR per gram",
           "context": "International bulk commodity average, not Indian retail"
         },
         "Tin": {
-          "ratePerGram": 4.13606,
+          "ratePerGram": 4.12956,
           "currency": "INR",
           "purity": 1000,
           "basis": "monthly_reference",
           "date": "2026-11",
           "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
           "fxSource": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-          "fxDate": "2026-12-30",
+          "fxDate": "2026-12-31",
           "unit": "INR per gram",
           "context": "International bulk commodity average, not Indian retail"
         },
         "Nickel": {
-          "ratePerGram": 1.46571,
+          "ratePerGram": 1.46341,
           "currency": "INR",
           "purity": 1000,
           "basis": "monthly_reference",
           "date": "2026-11",
           "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
           "fxSource": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-          "fxDate": "2026-12-30",
+          "fxDate": "2026-12-31",
           "unit": "INR per gram",
           "context": "International bulk commodity average, not Indian retail"
         },
         "Zinc": {
-          "ratePerGram": 0.34989,
+          "ratePerGram": 0.34934,
           "currency": "INR",
           "purity": 1000,
           "basis": "monthly_reference",
           "date": "2026-11",
           "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
           "fxSource": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-          "fxDate": "2026-12-30",
+          "fxDate": "2026-12-31",
           "unit": "INR per gram",
           "context": "International bulk commodity average, not Indian retail"
         }
